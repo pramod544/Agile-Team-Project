@@ -8,7 +8,7 @@ To understand Agile methodology and learn team collaboration using GitHub.
 
 ## Team Members
 1.Pramod nehe
-2.Keushna chandre
+2.Krushna chandre
 3.Krushna somvanshi
 
 ## Project Domain
